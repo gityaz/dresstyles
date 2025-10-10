@@ -37,8 +37,8 @@ const formSchema = z.object({
   phone: z.string().min(10, {
     message: "Please enter a valid phone number.",
   }),
-  inquiryType: z.string({
-    required_error: "Please select an inquiry type.",
+  inquiryType: z.string().min(1, {
+    message: "Please select an inquiry type.",
   }),
   productInterest: z.string().optional(),
   message: z.string().min(10, {
@@ -172,7 +172,7 @@ export function ContactForm() {
                 </SelectContent>
               </Select>
               <FormDescription>
-                Let us know which collection you're interested in
+                Let us know which collection you&apos;re interested in
               </FormDescription>
               <FormMessage />
             </FormItem>
@@ -203,7 +203,7 @@ export function ContactForm() {
             animate={{ opacity: 1, y: 0 }}
             className="bg-green-50 border border-green-200 text-green-700 px-4 py-3 rounded-lg"
           >
-            Thank you for your inquiry! We'll get back to you within 24 hours.
+            Thank you for your inquiry! We&apos;ll get back to you within 24 hours.
           </motion.div>
         )}
 

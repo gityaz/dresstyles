@@ -2,8 +2,8 @@
 
 import { useState, useEffect } from "react"
 import Link from "next/link"
-import { motion, AnimatePresence } from "framer-motion"
-import { Menu, X, ShoppingBag, Search, Globe } from "lucide-react"
+import { motion } from "framer-motion"
+import { Menu, ShoppingBag, Search, Globe } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import {
   NavigationMenu,

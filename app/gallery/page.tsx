@@ -1,6 +1,6 @@
 "use client"
 
-import { useState, useMemo, useEffect } from "react"
+import { Suspense, useState, useMemo, useEffect } from "react"
 import { motion, AnimatePresence } from "framer-motion"
 import { useSearchParams } from "next/navigation"
 import { ProductCard } from "@/components/gallery/ProductCard"
@@ -9,7 +9,7 @@ import { FilterBar } from "@/components/gallery/FilterBar"
 import { products } from "@/lib/constants"
 import { fadeInUp, staggerContainer } from "@/lib/animations"
 
-export default function Gallery() {
+function GalleryContent() {
   const searchParams = useSearchParams()
   const [selectedCategory, setSelectedCategory] = useState("all")
   const [sortBy, setSortBy] = useState("featured")
@@ -146,5 +146,13 @@ export default function Gallery() {
         product={selectedProduct}
       />
     </div>
+  )
+}
+
+export default function Gallery() {
+  return (
+    <Suspense fallback={<div className="min-h-screen pt-20" />}>
+      <GalleryContent />
+    </Suspense>
   )
 }

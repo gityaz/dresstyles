@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion"
 import Image from "next/image"
-import { fadeInUp, slideInFromLeft, slideInFromRight } from "@/lib/animations"
+import { slideInFromLeft, slideInFromRight } from "@/lib/animations"
 
 export function BrandStory() {
   return (

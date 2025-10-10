@@ -60,7 +60,7 @@ export default function Contact() {
               variants={fadeInUp}
               className="text-lg text-gray-600"
             >
-              We'd love to hear from you. Send us a message and we'll respond
+              We&apos;d love to hear from you. Send us a message and we&apos;ll respond
               within 24 hours.
             </motion.p>
           </motion.div>

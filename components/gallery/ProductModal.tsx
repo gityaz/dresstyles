@@ -1,13 +1,9 @@
 "use client"
-
-import { motion, AnimatePresence } from "framer-motion"
 import Image from "next/image"
 import { X, ShoppingBag, Heart, Share2 } from "lucide-react"
 import {
   Dialog,
   DialogContent,
-  DialogDescription,
-  DialogHeader,
   DialogTitle,
 } from "@/components/ui/dialog"
 import { Button } from "@/components/ui/button"
