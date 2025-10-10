@@ -19,7 +19,7 @@ export function HeroSection() {
       {/* Hero Image */}
       <div className="absolute inset-0 z-0">
         <Image
-          src="/images/placeholder/hero.png"
+          src={`${process.env.NODE_ENV === 'production' ? '/dresstyles' : ''}/images/placeholder/hero.png`}
           alt="Elegant Abayas Collection"
           fill
           className="object-cover"

@@ -91,7 +91,7 @@ export function BrandStory() {
           >
             <div className="relative aspect-[4/5] rounded-2xl overflow-hidden shadow-smooth-lg">
               <Image
-                src="/images/placeholder/brand-story.png"
+                src={`${process.env.NODE_ENV === 'production' ? '/dresstyles' : ''}/images/placeholder/brand-story.png`}
                 alt="DresStyles Brand Story"
                 fill
                 className="object-cover"
