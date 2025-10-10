@@ -1,7 +1,7 @@
 export const siteConfig = {
   name: "DresStyles",
   description: "Elegant Abayas for the Modern Woman",
-  url: "https://dresstyles.com",
+  url: "https://gityaz.github.io/dresstyles",
   ogImage: "https://dresstyles.com/og.jpg",
   links: {
     instagram: "https://instagram.com/dresstyles",
