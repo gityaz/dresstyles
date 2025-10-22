@@ -5,6 +5,7 @@ import Link from "next/link"
 import { motion } from "framer-motion"
 import { Menu, ShoppingBag, Search, Globe } from "lucide-react"
 import { Button } from "@/components/ui/button"
+import { ThemeToggle } from "@/components/ui/theme-toggle"
 import {
   NavigationMenu,
   NavigationMenuContent,
@@ -111,6 +112,7 @@ export function Header() {
             <Button variant="ghost" size="icon" className="hidden md:flex">
               <Globe className="h-5 w-5" />
             </Button>
+            <ThemeToggle />
             <Button variant="ghost" size="icon">
               <ShoppingBag className="h-5 w-5" />
             </Button>
@@ -124,6 +126,10 @@ export function Header() {
               </SheetTrigger>
               <SheetContent side="right" className="w-[300px] sm:w-[400px]">
                 <nav className="flex flex-col space-y-6 mt-8">
+                  <div className="flex items-center justify-between">
+                    <span className="text-lg font-medium">Theme</span>
+                    <ThemeToggle />
+                  </div>
                   <Link
                     href="/"
                     onClick={() => setIsOpen(false)}
